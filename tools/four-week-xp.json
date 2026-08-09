@@ -1,0 +1,18 @@
+{
+  "levels": 5,
+  "max_xp": 400,
+  "curve": "quadratic",
+  "round_to": 5,
+  "sources": [
+    {
+      "name": "Complete a field note",
+      "xp": 100,
+      "count": 4
+    },
+    {
+      "name": "Revise a note after feedback",
+      "xp": 25,
+      "count": 4
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Creek survey",
+  "weeks": 4,
+  "retune_weeks": [
+    2
+  ],
+  "elements": [
+    {
+      "name": "Field notes",
+      "week": 1,
+      "story_line": "The survey team needs its first observations.",
+      "low_tech": "Field notebook"
+    },
+    {
+      "name": "Peer review",
+      "week": 2,
+      "requires": [
+        "Field notes"
+      ],
+      "story_line": "Exchange notes to check each observation.",
+      "low_tech": "Paper review checklist"
+    },
+    {
+      "name": "Class map",
+      "week": 4,
+      "requires": [
+        "Peer review"
+      ],
+      "story_line": "Add the checked observations to our map.",
+      "low_tech": "Printed map and labels"
+    }
+  ]
+}

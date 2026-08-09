@@ -1,0 +1,15 @@
+{
+  "length": 30,
+  "mode": "race",
+  "players": 4,
+  "dice": {"sides": 6},
+  "exact_finish": false,
+  "p_correct": 0.7,
+  "seconds_per_turn": 45,
+  "squares": {
+    "4": "question", "6": {"type": "jump", "to": 12}, "8": "question", "10": "chance",
+    "13": {"type": "penalty", "move": -3}, "15": "question", "17": "bonus",
+    "19": "skip", "21": "question", "23": {"type": "jump", "to": 14}, "25": "question",
+    "27": "chance"
+  }
+}

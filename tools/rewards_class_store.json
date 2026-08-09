@@ -1,0 +1,8 @@
+{
+  "rewards": [
+    {"name": "Sticker", "type": "stuff", "frequency": "per_action", "ceremony": false},
+    {"name": "Pencil from the class store", "type": "stuff", "frequency": "weekly", "ceremony": false},
+    {"name": "Candy for finishing a worksheet", "type": "stuff", "frequency": "daily", "rewards_loved_activity": true},
+    {"name": "Star of the day", "type": "status", "frequency": "daily", "requires_behavior": false}
+  ]
+}

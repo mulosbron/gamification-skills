@@ -1,0 +1,15 @@
+{
+  "name": "Reading Quest (revised)",
+  "voluntary": true,
+  "measurement_plan": true,
+  "update_plan": true,
+  "mechanics": [
+    {"name": "Pick your own first book and personal page goal", "drives": [3, 2], "player_types": ["achiever", "explorer"], "phase": "onboarding", "rewards": ["power"]},
+    {"name": "Secret shelf unlocked by finishing two genres", "drives": ["unpredictability", "accomplishment"], "player_types": ["explorer"], "phase": "onboarding", "rewards": ["access"]},
+    {"name": "Guild reading hours with a shared team jar", "drives": [5, 1], "player_types": ["socializer"], "phase": "scaffolding", "rewards": ["status"]},
+    {"name": "Weekly duel: summarise a book for the other guild", "drives": [5, 7], "player_types": ["competitor", "socializer"], "phase": "scaffolding", "rewards": ["power"]},
+    {"name": "Reading Champion keeps the title only while helping one reader", "drives": [8, 2], "player_types": ["achiever", "competitor"], "phase": "endgame", "rewards": ["status"]},
+    {"name": "Book Club board: choose next month's titles", "drives": [3, 1], "player_types": ["socializer", "explorer"], "phase": "endgame", "rewards": ["power", "access"]},
+    {"name": "Countdown to the library takeover day", "drives": [6, 1], "player_types": ["achiever"], "phase": "scaffolding", "rewards": ["stuff"]}
+  ]
+}

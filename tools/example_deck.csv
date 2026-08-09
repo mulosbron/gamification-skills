@@ -1,0 +1,23 @@
+type,count,objective,title,text,answer
+city,1,africa,Nairobi,Capital city near a national park,Africa
+city,1,africa,Cairo,City on the Nile River,Africa
+city,1,africa,Accra,Coastal capital on the Gulf of Guinea,Africa
+city,1,asia,Tokyo,Capital city near Tokyo Bay,Asia
+city,1,asia,Delhi,Large city on the Yamuna River,Asia
+city,1,asia,Singapore,Island city-state at the southern end of the Malay Peninsula,Asia
+city,1,europe,Paris,Capital city on the Seine River,Europe
+city,1,europe,Rome,Capital city with ancient amphitheatres,Europe
+city,1,europe,Reykjavik,Capital city on a volcanic island,Europe
+city,1,north_america,New York City,Major city at the mouth of the Hudson River,North America
+city,1,north_america,Mexico City,High-altitude capital in a mountain basin,North America
+city,1,north_america,Toronto,Major city on Lake Ontario,North America
+city,1,south_america,Lima,Capital city on the Pacific coast,South America
+city,1,south_america,Bogota,Capital city in the Andes,South America
+
+city,1,oceania,Sydney,Harbour city in southeastern Australia,Oceania
+city,1,oceania,Wellington,Capital city at the southern end of New Zealand's North Island,Oceania
+
+power,1,,Explorer,Look at one card from the draw pile,
+power,1,,Navigator,Choose the next category,
+power,1,,Shield,Cancel one challenge against you,
+power,1,,Wildcard,Counts as any city,

@@ -1,0 +1,9 @@
+{
+  "rewards": [
+    {"name": "Reading Champion (picks and reads the next class story first)", "type": "status", "frequency": "weekly", "requires_behavior": true, "ceremony": true, "delivery": "fixed"},
+    {"name": "Thank-you star toward the end-of-term raffle", "type": "access", "frequency": "milestone", "ceremony": true, "delivery": "raffle"},
+    {"name": "Choose the next team challenge", "type": "power", "frequency": "milestone", "requires_behavior": true, "ceremony": true, "delivery": "random"},
+    {"name": "Lunch with the head teacher, shared with a classmate", "type": "access", "frequency": "once", "ceremony": true, "delivery": "shared"},
+    {"name": "Guild badge set", "type": "stuff", "frequency": "milestone", "ceremony": true, "delivery": "collection"}
+  ]
+}

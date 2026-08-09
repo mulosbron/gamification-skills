@@ -1,0 +1,12 @@
+{
+  "name": "Reading Quest (flawed first draft)",
+  "voluntary": false,
+  "measurement_plan": false,
+  "update_plan": true,
+  "mechanics": [
+    {"name": "Points per page", "drives": [2], "player_types": ["achiever"], "phase": "onboarding", "rewards": ["stuff"]},
+    {"name": "Class leaderboard", "drives": [2, 8], "player_types": ["achiever", "competitor"], "phase": "onboarding", "rewards": ["stuff"]},
+    {"name": "Sticker for every book", "drives": [4], "player_types": ["achiever"], "phase": "scaffolding", "rewards": ["stuff"]},
+    {"name": "Weekly champion title", "drives": [2, 5], "player_types": ["competitor"], "phase": "scaffolding", "rewards": ["status"]}
+  ]
+}

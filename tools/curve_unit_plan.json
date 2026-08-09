@@ -1,0 +1,10 @@
+{
+  "steps": [
+    {"name": "Week 1: boss fight on day one", "challenge": 6, "skill": 2},
+    {"name": "Week 2: practice", "challenge": 3, "skill": 3},
+    {"name": "Week 3: practice", "challenge": 3, "skill": 4},
+    {"name": "Week 4: practice", "challenge": 3, "skill": 5},
+    {"name": "Week 5: team puzzle", "challenge": 8, "skill": 5},
+    {"name": "Week 6: review", "challenge": 4, "skill": 6}
+  ]
+}

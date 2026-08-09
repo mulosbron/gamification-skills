@@ -1,0 +1,10 @@
+{
+  "steps": [
+    {"name": "Week 1: tour and personal goal", "challenge": 2, "skill": 2},
+    {"name": "Week 2: solo quests", "challenge": 3, "skill": 3},
+    {"name": "Week 3: pair quests", "challenge": 4, "skill": 4},
+    {"name": "Week 4: team puzzle", "challenge": 5.5, "skill": 5},
+    {"name": "Week 5: mentoring round", "challenge": 7, "skill": 6.5},
+    {"name": "Week 6: design a quest for others", "challenge": 8, "skill": 7.5}
+  ]
+}
